@@ -79,3 +79,7 @@ publicarse. La portada (portada.jpg) igual: 860 px de ancho centrados sobre el c
     node herramientas/foto.js marcas/padelmagic/plantilla-proyecto.html 1.jpg 1080 1350 '{"foto":"proyectos/finolhu-baa-atoll-maldives.jpg","titulo":"Finolhu Baa Atoll, Maldivas","meta":"Pista a medida en entorno marino","pos":"50% 50%"}'
 
 LinkedIn: textos más largos y técnicos que en Instagram, con el enlace escrito (en LinkedIn sí se puede pulsar) y 3 a 5 hashtags.
+
+Coherencia: todas las piezas de PadelMagic salen de estas dos plantillas, sin variaciones (azul #1E3A6B, logo blanco grande, Archivo e Inter, 1080x1350, fotos con marca de agua). Nada de diseños sueltos.
+
+Idioma en LinkedIn: en inglés, con los enlaces a la versión inglesa de padelmagic.es. En español solo lo dirigido a clubes de España. Instagram y Facebook siguen en español.
