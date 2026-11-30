@@ -28,3 +28,4 @@
 | 2026-11-30 | 13:30 | ReservaDeportes | Carrusel (7) | Para concejalías: 5 cosas que pedir a un sistema de reservas | publicaciones/2026-11-30-reservadeportes-5-cosas-concejalias |
 | 2026-12-02 | 13:30 | ReservaDeportes | Reel (música: Excited Day, bbox) | Demo interactiva: el vecino reserva y entra en el panel del ayuntamiento | publicaciones/2026-12-02-reservadeportes-reel-demo-panel |
 | 2026-12-04 | 13:30 | ReservaDeportes | Imagen | Antes y ahora (clubes y polideportivos) | publicaciones/2026-12-04-reservadeportes-antes-ahora |
+| 2026-12-09 | 19:30 | Tira y afloja | Reel (presentadora con IA, voz y subtítulos) | Así de fácil: nivel, dos equipos y la cuerda (partida real en la pizarra) | publicaciones/2026-12-09-tirayafloja-reel-presentadora |
