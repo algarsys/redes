@@ -36,3 +36,5 @@
 | 2026-12-08 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (9) | EN: The people behind your court (serie 3, equipo) | publicaciones/2026-12-08-padelmagic-linkedin-the-team |
 | 2026-12-02 | 13:00 | PadelMagic | Carrusel (7) | Así fabricamos una pista de pádel | publicaciones/2026-12-02-padelmagic-fabricacion |
 | 2026-12-04 | 13:00 | PadelMagic | Imagen | Proyecto: Finolhu Baa Atoll, Maldivas (anticorrosión) | publicaciones/2026-12-04-padelmagic-finolhu-maldivas |
+| 2026-12-07 | 13:00 | PadelMagic | Reel | Proyectos por el mundo (Maldivas, Dubái, Georgia, Portugal, Marruecos) | publicaciones/2026-12-07-padelmagic-reel-proyectos |
+| 2026-12-10 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: Courts around the world (reel de proyectos) | publicaciones/2026-12-10-padelmagic-linkedin-reel-projects |
