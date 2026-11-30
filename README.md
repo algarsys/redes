@@ -81,6 +81,6 @@ publicarse. La portada (portada.jpg) igual: 860 px de ancho centrados sobre el c
 LinkedIn: textos más largos y técnicos que en Instagram, con el enlace escrito (en LinkedIn sí se puede pulsar) y 3 a 5 hashtags.
 
 Coherencia sin monotonía: todas las piezas de PadelMagic salen de estas dos plantillas y comparten azul #1E3A6B, logo blanco grande, Archivo e Inter y 1080x1350 (fotos con marca de agua). Lo que cambia es la composición: proyecto, carrusel (portada, paso, final), equipo (caras del equipo), persona (foto al lado del nombre, cargo y lo que hace, con una foto de su trabajo debajo; con "cita" solo si es una frase real suya) y dato (una cifra grande). No repetir la misma composición dos publicaciones seguidas.
-- `equipo/<nombre>.jpg`: fotos del equipo (las de padelmagic.es/quienes-somos).
+- `equipo/<nombre>.jpg`: fotos del equipo (las de padelmagic.es/quienes-somos), con el nombre y el cargo que pone la web.
 
 Idioma en LinkedIn: en inglés, con los enlaces a la versión inglesa de padelmagic.es. En español solo lo dirigido a clubes de España. Instagram y Facebook siguen en español.
