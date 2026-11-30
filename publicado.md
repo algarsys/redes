@@ -33,5 +33,6 @@
 | 2026-12-02 | 10:00 | ReservaDeportes (LinkedIn) | Vídeo | Demo interactiva: el vecino reserva y el ayuntamiento lo ve | publicaciones/2026-12-02-reservadeportes-linkedin-demo-panel |
 | 2026-12-03 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (7) | EN: What makes a PadelMagic court different (serie 2) | publicaciones/2026-12-03-padelmagic-linkedin-what-makes-us-different |
 | 2026-12-04 | 09:15 | PadelMagic (LinkedIn) | Imagen | EN: Proyecto Finolhu Baa Atoll, Maldives (anticorrosión) | publicaciones/2026-12-04-padelmagic-linkedin-finolhu-maldives-en |
+| 2026-12-08 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (8) | EN: The people behind your court (serie 3, equipo) | publicaciones/2026-12-08-padelmagic-linkedin-the-team |
 | 2026-12-02 | 13:00 | PadelMagic | Carrusel (7) | Así fabricamos una pista de pádel | publicaciones/2026-12-02-padelmagic-fabricacion |
 | 2026-12-04 | 13:00 | PadelMagic | Imagen | Proyecto: Finolhu Baa Atoll, Maldivas (anticorrosión) | publicaciones/2026-12-04-padelmagic-finolhu-maldivas |

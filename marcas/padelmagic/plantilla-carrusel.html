@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8">
 <link rel="stylesheet" href="comun.css">
 <style>
-  /* Carrusel 1080x1350 (en LinkedIn sale como documento PDF). Tipos: portada, paso, final. */
+  /* Carrusel 1080x1350 (en LinkedIn sale como documento PDF). Tipos: portada, paso, final, equipo, persona, dato. Misma familia: azul, logo blanco grande, Archivo e Inter; cambia la composición. */
   .portada{background:var(--navy)}
   .portada .logo{position:absolute;left:64px;top:64px;width:520px}
   .portada .txt{position:absolute;left:64px;right:64px;top:250px}
@@ -26,12 +26,46 @@
   .final h1{color:#fff;font-weight:800;font-size:64px;line-height:1.08}
   .final p{margin-top:28px;color:var(--suave);font-size:34px;line-height:1.35}
   .final .web{display:inline-block;margin-top:56px;padding:22px 48px;border:3px solid #fff;border-radius:999px;color:#fff;font-family:'Archivo';font-weight:800;font-size:42px}
+  /* equipo: portada con las caras del equipo abajo (fotos de equipo/, en blanco y negro) */
+  .equipo{background:var(--navy)}
+  .equipo .logo{position:absolute;left:64px;top:64px;width:520px}
+  .equipo .txt{position:absolute;left:64px;right:64px;top:220px}
+  .equipo h1{color:#fff;font-weight:900;font-size:92px;line-height:.98}
+  .equipo p{margin-top:28px;color:var(--suave);font-size:36px;line-height:1.3;font-weight:500;max-width:900px}
+  .equipo .caras{position:absolute;left:0;bottom:0;display:grid;grid-template-columns:repeat(4,270px)}
+  .equipo .caras img{width:270px;height:220px;object-fit:cover;object-position:50% 30%;filter:grayscale(1);display:block}
+
+  /* persona: foto al lado del nombre y el cargo; debajo lo que hace (o su frase en "cita": solo frases reales) y abajo una foto de su trabajo ("trabajo") */
+  .persona{background:var(--navy)}
+  .persona .logo{position:absolute;left:64px;top:64px;width:400px}
+  .persona .ph{position:absolute;left:64px;top:196px;width:420px;height:420px;border-radius:12px;object-fit:cover;filter:grayscale(1)}
+  .persona .lado{position:absolute;left:524px;right:64px;top:212px}
+  .persona .num{font-family:'Archivo';font-weight:800;font-size:30px;color:var(--suave)}
+  .persona .nombre{margin-top:16px;font-family:'Archivo';font-weight:800;font-size:64px;line-height:1.02;color:#fff}
+  .persona .rol{margin-top:18px;font-size:30px;line-height:1.3;color:var(--suave);font-weight:500}
+  .persona .txt{position:absolute;left:64px;right:64px;top:664px}
+  .persona .txt p{font-family:'Archivo';font-weight:700;font-size:46px;line-height:1.16;color:#fff}
+  .persona .txt p.cita{font-style:italic}
+  .persona .foto{top:930px;height:420px;object-position:var(--pos,50% 50%)}
+  .persona .web{position:absolute;left:64px;bottom:60px;color:var(--suave);font-size:28px;font-weight:600}
+
+  /* dato: una cifra grande, su explicación y una foto abajo */
+  .dato{background:var(--navy)}
+  .dato .logo{position:absolute;left:64px;top:64px;width:400px}
+  .dato .cifra{position:absolute;left:56px;top:180px;font-family:'Archivo';font-weight:900;font-size:300px;line-height:1;color:#fff;letter-spacing:-.03em;white-space:nowrap}
+  .dato .txt{position:absolute;left:64px;right:64px;top:510px}
+  .dato h2{font-weight:800;font-size:56px;line-height:1.05;color:#fff}
+  .dato p{margin-top:18px;font-size:32px;line-height:1.34;color:var(--suave)}
+  .dato .foto{top:860px;height:490px;object-position:var(--pos,50% 50%)}
 </style></head>
 <body id="b">
 <script>
 // datos: {"tipo":"portada","titulo":"...","sub":"...","foto":"fabrica/x.jpg","pos":"50% 50%"}
 //        {"tipo":"paso","num":"2/7","titulo":"...","texto":"...","foto":"fabrica/x.jpg","pos":"50% 40%","pie":"Fábrica propia en Valladolid"}
 //        {"tipo":"final","titulo":"...","texto":"...","web":"padelmagic.es"}
+//        {"tipo":"equipo","titulo":"...","sub":"...","caras":["equipo/ernesto.jpg",...12]}
+//        {"tipo":"persona","num":"1/6 · Design","foto":"equipo/helal.jpg","nombre":"Helal","rol":"...","texto":"...","trabajo":"fabrica/x.jpg","pos":"50% 50%"}  (o "cita" en vez de "texto": solo frases reales)
+//        {"tipo":"dato","cifra":"624","titulo":"...","texto":"...","foto":"modelos/x.jpg","pos":"50% 50%"}
 const esc = s => (s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 window.pinta = d => {
   const b = document.getElementById('b'); b.className = d.tipo;
@@ -39,6 +73,9 @@ window.pinta = d => {
   const logo = '<img class="logo" src="logo-blanco.png" alt="PadelMagic">';
   if (d.tipo === 'portada') b.innerHTML = logo + `<div class="txt"><h1>${esc(d.titulo)}</h1><p>${esc(d.sub)}</p></div><img class="foto" src="${d.foto}">`;
   if (d.tipo === 'paso') b.innerHTML = `<img class="foto" src="${d.foto}"><div class="txt"><div class="num">${esc(d.num)}</div><h2>${esc(d.titulo)}</h2><p>${esc(d.texto)}</p></div><div class="pie">${logo}<span>${esc(d.pie || '')}</span></div>`;
+  if (d.tipo === 'equipo') b.innerHTML = logo + `<div class="txt"><h1>${esc(d.titulo)}</h1><p>${esc(d.sub)}</p></div><div class="caras">${(d.caras || []).slice(0, 12).map(c => `<img src="${c}">`).join('')}</div>`;
+  if (d.tipo === 'persona') b.innerHTML = logo + `<img class="ph" src="${d.foto}"><div class="lado"><div class="num">${esc(d.num)}</div><div class="nombre">${esc(d.nombre)}</div><div class="rol">${esc(d.rol)}</div></div><div class="txt">${d.cita ? `<p class="cita">\u201C${esc(d.cita)}\u201D</p>` : `<p>${esc(d.texto)}</p>`}</div>` + (d.trabajo ? `<img class="foto" src="${d.trabajo}">` : `<div class="web">${esc(d.web || 'padelmagic.es')}</div>`);
+  if (d.tipo === 'dato') b.innerHTML = logo + `<div class="cifra">${esc(d.cifra)}</div><div class="txt"><h2>${esc(d.titulo)}</h2><p>${esc(d.texto)}</p></div><img class="foto" src="${d.foto}">`;
   if (d.tipo === 'final') b.innerHTML = logo + `<div class="txt"><h1>${esc(d.titulo)}</h1><p>${esc(d.texto)}</p><div class="web">${esc(d.web || 'padelmagic.es')}</div></div>`;
 };
 </script>
