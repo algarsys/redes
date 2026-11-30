@@ -67,3 +67,15 @@ de cada lado: lo que llega al borde (logo, títulos, el marco de la partida) sal
 herramientas/encoge-reel.sh, que encoge el fotograma al 80 % (860 px de ancho, centrado) y rellena con el color de
 fondo. reel-gancho.sh y reel-escenas.py ya lo hacen solos; un reel montado a mano tiene que pasar por él antes de
 publicarse. La portada (portada.jpg) igual: 860 px de ancho centrados sobre el color de fondo.
+
+## PadelMagic (marcas/padelmagic/)
+
+- `datos.md`: lo único que se puede afirmar (modelos, estructura, montaje, estilo). Leer antes de escribir nada.
+- `proyectos.json` y `proyectos/<slug>.jpg`: 89 proyectos de padelmagic.es con su texto, país, modelo y enlace (las fotos ya llevan la marca de agua). Sin los de Alemania ni Liverpool.
+- `fabrica/` (nave, corte, soldadura, pintura, carga) y `modelos/` (renders y fotos de los modelos).
+- `logo-blanco.png`: logo en blanco para fondo azul, siempre grande.
+- Plantillas 1080x1350: `plantilla-proyecto.html` (foto arriba y franja azul con logo, título y una línea) y `plantilla-carrusel.html` (tipos portada, paso y final; en LinkedIn se publica como documento PDF con linkedinData.publishImagesAsPDF).
+
+    node herramientas/foto.js marcas/padelmagic/plantilla-proyecto.html 1.jpg 1080 1350 '{"foto":"proyectos/finolhu-baa-atoll-maldives.jpg","titulo":"Finolhu Baa Atoll, Maldivas","meta":"Pista a medida en entorno marino","pos":"50% 50%"}'
+
+LinkedIn: textos más largos y técnicos que en Instagram, con el enlace escrito (en LinkedIn sí se puede pulsar) y 3 a 5 hashtags.

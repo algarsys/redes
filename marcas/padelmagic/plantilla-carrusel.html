@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="comun.css">
+<style>
+  /* Carrusel 1080x1350 (en LinkedIn sale como documento PDF). Tipos: portada, paso, final. */
+  .portada{background:var(--navy)}
+  .portada .logo{position:absolute;left:64px;top:64px;width:520px}
+  .portada .txt{position:absolute;left:64px;right:64px;top:250px}
+  .portada h1{color:#fff;font-weight:900;font-size:92px;line-height:.98}
+  .portada p{margin-top:28px;color:var(--suave);font-size:36px;line-height:1.3;font-weight:500;max-width:900px}
+  .portada .foto{top:700px;height:650px;object-position:var(--pos,50% 50%)}
+
+  .paso{background:var(--surface)}
+  .paso .foto{height:760px;object-position:var(--pos,50% 50%)}
+  .paso .txt{position:absolute;left:64px;right:64px;top:812px}
+  .paso .num{font-family:'Archivo';font-weight:800;font-size:30px;color:var(--navy-l)}
+  .paso h2{margin-top:10px;font-weight:800;font-size:64px;line-height:1.02;color:var(--navy-d)}
+  .paso p{margin-top:20px;font-size:33px;line-height:1.34;color:#26354A}
+  .paso .pie{position:absolute;left:0;right:0;bottom:0;height:104px;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+  .paso .pie .logo{width:300px}
+  .paso .pie span{color:var(--suave);font-size:26px;font-weight:600}
+
+  .final{background:var(--navy)}
+  .final .logo{position:absolute;left:50%;top:300px;transform:translateX(-50%);width:820px}
+  .final .txt{position:absolute;left:80px;right:80px;top:600px;text-align:center}
+  .final h1{color:#fff;font-weight:800;font-size:64px;line-height:1.08}
+  .final p{margin-top:28px;color:var(--suave);font-size:34px;line-height:1.35}
+  .final .web{display:inline-block;margin-top:56px;padding:22px 48px;border:3px solid #fff;border-radius:999px;color:#fff;font-family:'Archivo';font-weight:800;font-size:42px}
+</style></head>
+<body id="b">
+<script>
+// datos: {"tipo":"portada","titulo":"...","sub":"...","foto":"fabrica/x.jpg","pos":"50% 50%"}
+//        {"tipo":"paso","num":"2/7","titulo":"...","texto":"...","foto":"fabrica/x.jpg","pos":"50% 40%","pie":"Fábrica propia en Valladolid"}
+//        {"tipo":"final","titulo":"...","texto":"...","web":"padelmagic.es"}
+const esc = s => (s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+window.pinta = d => {
+  const b = document.getElementById('b'); b.className = d.tipo;
+  if (d.pos) document.documentElement.style.setProperty('--pos', d.pos);
+  const logo = '<img class="logo" src="logo-blanco.png" alt="PadelMagic">';
+  if (d.tipo === 'portada') b.innerHTML = logo + `<div class="txt"><h1>${esc(d.titulo)}</h1><p>${esc(d.sub)}</p></div><img class="foto" src="${d.foto}">`;
+  if (d.tipo === 'paso') b.innerHTML = `<img class="foto" src="${d.foto}"><div class="txt"><div class="num">${esc(d.num)}</div><h2>${esc(d.titulo)}</h2><p>${esc(d.texto)}</p></div><div class="pie">${logo}<span>${esc(d.pie || '')}</span></div>`;
+  if (d.tipo === 'final') b.innerHTML = logo + `<div class="txt"><h1>${esc(d.titulo)}</h1><p>${esc(d.texto)}</p><div class="web">${esc(d.web || 'padelmagic.es')}</div></div>`;
+};
+</script>
+</body></html>

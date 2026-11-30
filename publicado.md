@@ -29,3 +29,7 @@
 | 2026-12-02 | 13:30 | ReservaDeportes | Reel (música: Excited Day, bbox) | Demo interactiva: el vecino reserva y entra en el panel del ayuntamiento | publicaciones/2026-12-02-reservadeportes-reel-demo-panel |
 | 2026-12-04 | 13:30 | ReservaDeportes | Imagen | Antes y ahora (clubes y polideportivos) | publicaciones/2026-12-04-reservadeportes-antes-ahora |
 | 2026-12-09 | 19:30 | Tira y afloja | Reel (presentadora con IA, voz y subtítulos) | Así de fácil: nivel, dos equipos y la cuerda (partida real en la pizarra) | publicaciones/2026-12-09-tirayafloja-reel-presentadora |
+| 2026-12-01 | 09:15 | PadelMagic (LinkedIn) | Imagen | Proyecto: FIP Gold Paredes, pista portátil oficial | publicaciones/2026-12-01-padelmagic-linkedin-fip-gold-paredes |
+| 2026-12-02 | 10:00 | ReservaDeportes (LinkedIn) | Vídeo | Demo interactiva: el vecino reserva y el ayuntamiento lo ve | publicaciones/2026-12-02-reservadeportes-linkedin-demo-panel |
+| 2026-12-03 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (7) | Así fabricamos una pista de pádel | publicaciones/2026-12-03-padelmagic-linkedin-fabricacion |
+| 2026-12-04 | 09:15 | PadelMagic (LinkedIn) | Imagen | Proyecto: Finolhu Baa Atoll, Maldivas (anticorrosión) | publicaciones/2026-12-04-padelmagic-linkedin-finolhu-maldivas |

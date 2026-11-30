@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="comun.css">
+<style>
+  /* Proyecto: foto real (ya lleva marca de agua) arriba y franja azul con el logo en blanco, grande. 1080x1350 */
+  .foto{height:1000px;object-position:var(--pos,50% 50%)}
+  .franja{position:absolute;left:0;right:0;bottom:0;height:350px;background:var(--navy);padding:52px 64px 0}
+  .franja .logo{width:440px}
+  .franja h1{margin-top:34px;color:#fff;font-weight:800;font-size:56px;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .franja p{margin-top:14px;color:var(--suave);font-size:30px;font-weight:500}
+</style></head>
+<body>
+  <img class="foto" id="foto" alt="">
+  <div class="franja">
+    <img class="logo" src="logo-blanco.png" alt="PadelMagic">
+    <h1 id="titulo"></h1>
+    <p id="meta"></p>
+  </div>
+<script>
+// datos: {"foto":"proyectos/<slug>.jpg","titulo":"Finolhu, Maldivas","meta":"Pista a medida · entorno marino","pos":"50% 40%"}
+window.pinta = d => {
+  document.getElementById('foto').src = d.foto;
+  if (d.pos) document.documentElement.style.setProperty('--pos', d.pos);
+  document.getElementById('titulo').textContent = d.titulo || '';
+  document.getElementById('meta').textContent = d.meta || '';
+};
+</script>
+</body></html>
