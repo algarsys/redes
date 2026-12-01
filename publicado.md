@@ -38,3 +38,5 @@
 | 2026-12-04 | 13:00 | PadelMagic | Imagen | Proyecto: Finolhu Baa Atoll, Maldivas (anticorrosión) | publicaciones/2026-12-04-padelmagic-finolhu-maldivas |
 | 2026-12-07 | 13:00 | PadelMagic | Reel | Proyectos por el mundo (Maldivas, Dubái, Georgia, Portugal, Marruecos) | publicaciones/2026-12-07-padelmagic-reel-proyectos |
 | 2026-12-10 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: Courts around the world (reel de proyectos) | publicaciones/2026-12-10-padelmagic-linkedin-reel-projects |
+| 2026-12-09 | 13:00 | PadelMagic | Reel | Lo que no se ve en una pista (vídeo del showroom: tornillería, vidrio sobre tubo) | publicaciones/2026-12-09-padelmagic-reel-detalles |
+| 2026-12-17 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: What you don't see on a padel court (vídeo del showroom) | publicaciones/2026-12-17-padelmagic-linkedin-reel-details |
