@@ -1,0 +1,11 @@
+Acaba la reserva a las 19:30. ¿Quién apaga la luz?
+
+Nadie. Con ReservaDeportes, quien reserva abre la pista desde el móvil en su franja y, si ha añadido la luz, se enciende. Al terminar la reserva, luz y acceso se apagan solos. Cada apertura queda registrada en el control de accesos.
+
+Cada placa lleva su propia conexión 4G: no depende del wifi de la instalación. Cero luces encendidas en pistas vacías.
+
+Es la demo interactiva de nuestra web: pruébala sin registrarte en reservadeportes.com (enlace en el perfil).
+
+¿En tu club o tu polideportivo quién apaga la luz? Cuéntanoslo en comentarios.
+
+#domotica #padel #clubdepadel #polideportivo #instalacionesdeportivas #gestiondeportiva #ahorroenergetico #reservasonline #ayuntamientos

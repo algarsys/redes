@@ -41,3 +41,10 @@
 | 2026-12-09 | 13:00 | PadelMagic | Reel | Lo que no se ve en una pista (vídeo del showroom: tornillería, vidrio sobre tubo) | publicaciones/2026-12-09-padelmagic-reel-detalles |
 | 2026-12-17 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: What you don't see on a padel court (vídeo del showroom) | publicaciones/2026-12-17-padelmagic-linkedin-reel-details |
 | 2026-12-14 | 13:00 | PadelMagic | Reel | Configurador 3D: la pista cambiando de colores | publicaciones/2026-12-14-padelmagic-reel-configurador |
+| 2026-12-07 | 19:30 | Tira y afloja | Carrusel (7) | Día de lluvia sin recreo: 5 juegos (Tira y afloja, Atrapa al fantasma, Bingo, Carrera de camellos, El robot perdido) | publicaciones/2026-12-07-tirayafloja-dia-de-lluvia |
+| 2026-12-11 | 19:30 | Tira y afloja (solo Instagram) | Carrusel (2) | Sorteo: últimos días, hasta el 14 a las 23:59 | publicaciones/2026-12-11-tirayafloja-sorteo-ultimos-dias |
+| 2026-12-07 | 13:30 | ReservaDeportes | Carrusel (7) | Para clubes de pádel: 5 cosas que pedir a un sistema de reservas | publicaciones/2026-12-07-reservadeportes-5-cosas-clubes |
+| 2026-12-09 | 13:30 | ReservaDeportes | Reel (demo interactiva, paso 2) | Acaba la reserva, ¿quién apaga la luz? (se apaga sola) | publicaciones/2026-12-09-reservadeportes-reel-luz-sola |
+| 2026-12-09 | 10:00 | ReservaDeportes (LinkedIn) | Documento PDF (7) | Clubes: 5 preguntas antes de elegir sistema de reservas | publicaciones/2026-12-09-reservadeportes-linkedin-5-cosas-clubes |
+| 2026-12-11 | 13:30 | ReservaDeportes | Carrusel (5) | Para comunidades de vecinos: zonas comunes sin discusiones | publicaciones/2026-12-11-reservadeportes-comunidades |
+| 2026-12-11 | 20:00 | PadelMagic | Carrusel (3), persona | Persona: Helio Cruz, Jefe de Instalación (proyectos de Portugal) | publicaciones/2026-12-11-padelmagic-persona-helio |

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
-<!-- Sorteo, carrusel 1080x1350. pinta({"tipo":"premio"}) o pinta({"tipo":"pasos"}) -->
+<!-- Sorteo, carrusel 1080x1350. pinta({"tipo":"premio"}), pinta({"tipo":"pasos"}) o, para recordar que acaba, pinta({"tipo":"recuerdo","titulo":"...","sub":"...","dia":"14","mes":"de diciembre","hora":"hasta las 23:59"}).
+     En pasos, "donde":"en la publicación del sorteo" cambia el texto del paso 2. -->
 <style>
 @font-face{font-family:'Baloo 2';font-weight:600;src:url('fuentes/baloo2-latin-600.woff2') format('woff2')}
 @font-face{font-family:'Baloo 2';font-weight:700;src:url('fuentes/baloo2-latin-700.woff2') format('woff2')}
@@ -27,6 +28,11 @@ h1{margin-top:14px;font-weight:800;font-size:112px;line-height:.95;letter-spacin
 .fecha{position:absolute;left:70px;bottom:50px;}
 .pasos .fecha{bottom:132px}
 .fecha{padding:12px 34px 7px;border-radius:999px;background:var(--amarillo);font-weight:800;font-size:40px}
+.recuerdo{background:#FFEAF5}
+.recuerdo h1{font-size:118px}
+.recuerdo .boleto{background:var(--rosa)}
+.recuerdo .boleto::before,.recuerdo .boleto::after{background:#FFEAF5}
+.recuerdo .boleto .diez{font-size:280px}
 /* pasos */
 .pasos{background:#FFF4D6}
 .pasos h1{font-size:110px;margin-top:56px}
@@ -51,10 +57,16 @@ window.pinta = function (d) {
       '<p class="sub">Para tu clase o para casa: los 100 juegos sin límite de partidas, en la pizarra, el ordenador o la tablet.</p>' +
       '<div class="boleto"><div class="diez">10</div><div class="txt">accesos ilimitados<span>Como la cuenta de 9,99 €, pago único. Sin cuotas.</span></div></div>' +
       '<span class="fecha">Hasta el 14 de diciembre</span>';
+  } else if (d.tipo === 'recuerdo') {
+    document.getElementById('desl').classList.remove('oculto');
+    c.innerHTML = '<span class="etq" style="background:#2E7BF6">Sorteo</span><h1>' + d.titulo + '</h1>' +
+      '<p class="sub">' + d.sub + '</p>' +
+      '<div class="boleto"><div class="diez">' + d.dia + '</div><div class="txt">' + d.mes + '<span>' + d.hora + '</span></div></div>' +
+      '<span class="fecha">10 cuentas para siempre</span>';
   } else {
     c.innerHTML = '<h1>Cómo participar</h1><div class="lista">' +
       '<div><b style="background:#2E7BF6">1</b><span>Sigue a la cuenta<small>@tirayafloja_retoseducativos</small></span></div>' +
-      '<div><b style="background:#E0329E">2</b><span>Dale a me gusta<small>a esta publicación</small></span></div>' +
+      '<div><b style="background:#E0329E">2</b><span>Dale a me gusta<small>' + (d.donde || 'a esta publicación') + '</small></span></div>' +
       '<div><b style="background:#2FA84F">3</b><span>Comenta y menciona<small>a un profe o a una familia</small></span></div>' +
       '</div><p class="nota">Cada persona distinta que menciones es una participación más, hasta 5.</p>' +
       '<span class="fecha">Sorteo: 15 de diciembre</span>' +

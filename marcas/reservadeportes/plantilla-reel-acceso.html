@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Fondo de Reel 1080x1920 de ReservaDeportes con un hueco grande casi cuadrado (simulador del paso 2 de la demo):
+     vídeo en x=40 y=470, 1000x1043. Datos: {"gancho":"...","linea":"...","cta":"...","foto":"(portada) imagen del hueco"} -->
+<link rel="stylesheet" href="comun.css">
+<style>
+html,body{width:1080px;height:1920px}
+.cab{position:absolute;left:60px;top:90px}
+.cab .logo img{height:120px}
+h1{position:absolute;left:60px;right:60px;top:262px;font-size:80px;line-height:1.02}
+.hp{position:absolute;left:28px;top:458px;width:1024px;height:1067px;border-radius:30px;background:#fff;box-shadow:0 40px 90px -30px rgba(0,0,0,.55);overflow:hidden}
+.hp img{position:absolute;left:12px;top:12px;width:1000px;height:1043px}
+.linea{position:absolute;left:60px;right:60px;top:1572px;font-family:'Archivo';font-weight:800;font-size:58px;line-height:1.08;color:#fff}
+.cta{position:absolute;left:60px;top:1770px;padding:14px 32px 12px;border-radius:999px;background:var(--orange);color:#fff;font-family:'Archivo';font-weight:800;font-size:40px;white-space:nowrap}
+</style></head>
+<body class="oscuro">
+<div class="cab"><span class="logo"><img src="logo.svg" alt="ReservaDeportes"></span></div>
+<h1 id="gancho"></h1>
+<div class="hp"><img id="foto" alt="" style="display:none"></div>
+<p class="linea" id="linea"></p>
+<span class="cta" id="cta">reservadeportes.com</span>
+<div class="franja"></div>
+<script>
+function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function ma(s) { return esc(s).replace(/\*([^*]+)\*/g, '<span class="o">$1</span>'); }
+window.pinta = function (d) {
+  var $ = function (i) { return document.getElementById(i); };
+  $('gancho').innerHTML = ma(d.gancho); $('linea').innerHTML = ma(d.linea); if (d.cta) $('cta').textContent = d.cta;
+  if (d.foto) { $('foto').src = d.foto; $('foto').style.display = 'block'; }
+  function encaja(el, alto) { var t = parseFloat(getComputedStyle(el).fontSize); while (el.scrollHeight > alto && t > 36) { t -= 4; el.style.fontSize = t + 'px'; } }
+  encaja($('gancho'), 180); encaja($('linea'), 170);
+};
+</script>
+</body></html>
