@@ -48,3 +48,6 @@
 | 2026-12-09 | 10:00 | ReservaDeportes (LinkedIn) | Documento PDF (7) | Clubes: 5 preguntas antes de elegir sistema de reservas | publicaciones/2026-12-09-reservadeportes-linkedin-5-cosas-clubes |
 | 2026-12-11 | 13:30 | ReservaDeportes | Carrusel (5) | Para comunidades de vecinos: zonas comunes sin discusiones | publicaciones/2026-12-11-reservadeportes-comunidades |
 | 2026-12-11 | 20:00 | PadelMagic | Carrusel (3), persona | Persona: Helio Cruz, Jefe de Instalación (proyectos de Portugal) | publicaciones/2026-12-11-padelmagic-persona-helio |
+| 2026-12-14 | 19:30 | Tira y afloja | Reel (música propia, 24 juegos distintos en 6 áreas) | ¿Y si toda la clase jugara a la vez? Más de 100 juegos (sin Tira y afloja, camellos, penaltis ni fantasmas) | publicaciones/2026-12-14-tirayafloja-reel-mas-de-100 |
+| 2026-12-15 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: From our factory to courts worldwide (fábrica, obras de clientes, cifras, WOW) | publicaciones/2026-12-15-padelmagic-linkedin-reel-factory-to-court |
+| 2026-12-16 | 13:00 | PadelMagic | Reel (música propia) | De la fábrica a pistas en todo el mundo (fábrica, obras de clientes, cifras, WOW) | publicaciones/2026-12-16-padelmagic-reel-de-la-fabrica-al-mundo |
