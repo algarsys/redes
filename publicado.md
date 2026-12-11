@@ -51,3 +51,4 @@
 | 2026-12-14 | 19:30 | Tira y afloja | Reel (música propia, 24 juegos distintos en 6 áreas) | ¿Y si toda la clase jugara a la vez? Más de 100 juegos (sin Tira y afloja, camellos, penaltis ni fantasmas) | publicaciones/2026-12-14-tirayafloja-reel-mas-de-100 |
 | 2026-12-15 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: From our factory to courts worldwide (fábrica, obras de clientes, cifras, WOW) | publicaciones/2026-12-15-padelmagic-linkedin-reel-factory-to-court |
 | 2026-12-16 | 13:00 | PadelMagic | Reel (música propia) | De la fábrica a pistas en todo el mundo (fábrica, obras de clientes, cifras, WOW) | publicaciones/2026-12-16-padelmagic-reel-de-la-fabrica-al-mundo |
+| 2026-12-12 | 11:00 | Tira y afloja | Reel (música propia, Instagram y Facebook) | Novedades: Salta colores, El número que falta y La balanza renovada | publicaciones/2026-12-12-tirayafloja-reel-novedades |
