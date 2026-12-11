@@ -52,3 +52,10 @@
 | 2026-12-15 | 09:15 | PadelMagic (LinkedIn) | Vídeo | EN: From our factory to courts worldwide (fábrica, obras de clientes, cifras, WOW) | publicaciones/2026-12-15-padelmagic-linkedin-reel-factory-to-court |
 | 2026-12-16 | 13:00 | PadelMagic | Reel (música propia) | De la fábrica a pistas en todo el mundo (fábrica, obras de clientes, cifras, WOW) | publicaciones/2026-12-16-padelmagic-reel-de-la-fabrica-al-mundo |
 | 2026-12-12 | 11:00 | Tira y afloja | Reel (música propia, Instagram y Facebook) | Novedades: Salta colores, El número que falta y La balanza renovada | publicaciones/2026-12-12-tirayafloja-reel-novedades |
+| 2026-12-14 | 13:30 | ReservaDeportes | Reel (demo interactiva, paso 3: panel) | ¿Cuántos programas usa tu polideportivo? Un solo panel (calendario, accesos, caja, estadísticas, empadronados) | publicaciones/2026-12-14-reservadeportes-reel-panel |
+| 2026-12-16 | 13:30 | ReservaDeportes | Carrusel (7) | Para ayuntamientos: todas tus instalaciones, una sola plataforma | publicaciones/2026-12-16-reservadeportes-ayuntamientos-una-plataforma |
+| 2026-12-16 | 10:00 | ReservaDeportes (LinkedIn) | Documento PDF (7) | Ayuntamientos: toda la gestión deportiva en una plataforma | publicaciones/2026-12-16-reservadeportes-linkedin-ayuntamientos |
+| 2026-12-18 | 13:30 | ReservaDeportes | Imagen | Novedad: nueva intranet casi lista (recordatorio "muy pronto") | publicaciones/2026-12-18-reservadeportes-intranet-muy-pronto |
+| 2026-12-16 | 19:30 | Tira y afloja | Imagen | Juego de la semana: Trazos de letras y números | publicaciones/2026-12-16-tirayafloja-juego-trazos |
+| 2026-12-18 | 19:30 | Tira y afloja | Carrusel (7) | Última semana antes de Navidad: 5 juegos (Duelo de preguntas, Penaltis, Crucigrama de cuentas, Sing and dance, Colorea por código) | publicaciones/2026-12-18-tirayafloja-antes-de-navidad |
+| 2026-12-18 | 14:00 | PadelMagic | Carrusel (5) | Tres modelos: ECO Standard, Panorámica y Top Professional | publicaciones/2026-12-18-padelmagic-tres-modelos |

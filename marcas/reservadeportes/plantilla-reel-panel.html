@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Fondo de Reel 1080x1920 de ReservaDeportes para el panel de gestión de la demo interactiva (paso 3), que es muy
+     ancho: hueco blanco con el vídeo en x=40 y=612, 1000x489. Debajo, la etiqueta de la pestaña y una frase que cambia
+     en cada escena. Datos: {"gancho":"...","etq":"Calendario","linea":"...","cta":"...","panel":"(portada) imagen"} -->
+<link rel="stylesheet" href="comun.css">
+<style>
+html,body{width:1080px;height:1920px}
+.cab{position:absolute;left:60px;top:96px}
+.cab .logo img{height:120px}
+h1{position:absolute;left:60px;right:60px;top:300px;font-size:88px}
+.hp{position:absolute;left:28px;top:600px;width:1024px;height:513px;border-radius:30px;background:#fff;box-shadow:0 40px 90px -30px rgba(0,0,0,.55);overflow:hidden}
+.hp img{position:absolute;left:12px;top:12px;width:1000px;height:489px}
+.etq{position:absolute;left:60px;top:1180px;font-size:38px;padding:12px 30px 11px}
+.linea{position:absolute;left:60px;right:60px;top:1268px;font-family:'Archivo';font-weight:800;font-size:72px;line-height:1.06;color:#fff;letter-spacing:-.02em}
+.cta{position:absolute;left:60px;top:1712px;padding:16px 34px 14px;border-radius:999px;background:#fff;color:var(--navy);font-family:'Archivo';font-weight:800;font-size:44px;white-space:nowrap}
+</style></head>
+<body class="oscuro">
+<div class="cab"><span class="logo"><img src="logo.svg" alt="ReservaDeportes"></span></div>
+<h1 id="gancho"></h1>
+<div class="hp"><img id="panel" alt="" style="display:none"></div>
+<span class="etq" id="etq"></span>
+<p class="linea" id="linea"></p>
+<span class="cta" id="cta">reservadeportes.com</span>
+<div class="franja"></div>
+<script>
+function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function ma(s) { return esc(s).replace(/\*([^*]+)\*/g, '<span class="o">$1</span>'); }
+window.pinta = function (d) {
+  var $ = function (i) { return document.getElementById(i); };
+  $('gancho').innerHTML = ma(d.gancho); $('linea').innerHTML = ma(d.linea); if (d.cta) $('cta').textContent = d.cta;
+  if (d.etq) $('etq').textContent = d.etq; else $('etq').style.display = 'none';
+  if (d.panel) { $('panel').src = d.panel; $('panel').style.display = 'block'; }
+  function encaja(el, alto) { var t = parseFloat(getComputedStyle(el).fontSize); while (el.scrollHeight > alto && t > 36) { t -= 4; el.style.fontSize = t + 'px'; } }
+  encaja($('gancho'), 200); encaja($('linea'), 400);
+};
+</script>
+</body></html>

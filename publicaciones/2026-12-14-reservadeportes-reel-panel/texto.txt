@@ -1,0 +1,9 @@
+¿Cuántos programas usa tu polideportivo para las reservas, la puerta, la caja y los usuarios?
+
+Con ReservaDeportes, uno. Desde el mismo panel ves el calendario de todas las pistas en tiempo real, cada apertura registrada con la persona, la puerta y la hora, la caja del día lista para exportar a Excel, la ocupación de cada día y los usuarios. Validas un empadronamiento y el vecino paga su tarifa en la siguiente reserva.
+
+Es la demo interactiva de nuestra web: pruébala sin registrarte en reservadeportes.com (enlace en el perfil).
+
+¿Cuántas herramientas usáis ahora en vuestra instalación? Cuéntanoslo en comentarios.
+
+#ayuntamientos #polideportivo #gestiondeportiva #concejaliadedeportes #instalacionesdeportivas #softwaredereservas #reservasonline #deportemunicipal

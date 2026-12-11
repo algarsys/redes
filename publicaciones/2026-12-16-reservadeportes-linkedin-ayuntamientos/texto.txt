@@ -1,0 +1,15 @@
+Un ayuntamiento con varias instalaciones deportivas suele trabajar con varias herramientas a la vez: una para las reservas, otra para la caja, llaves para los accesos y hojas de cálculo para los usuarios.
+
+ReservaDeportes reúne todo en una sola plataforma, integrada con la propia pista:
+
+1. Todas las instalaciones municipales bajo una sola cuenta y una sola factura, con ocupación e ingresos en directo por pista y por deporte.
+2. Tarifa de empadronado: el equipo valida el empadronamiento desde el panel y el vecino paga su tarifa en la siguiente reserva.
+3. Acceso desde el móvil en la franja reservada. Al terminar, luz y acceso se apagan solos. Cada placa lleva su propia conexión 4G, sin depender de la red de la instalación.
+4. Bonos y abonados con recibos SEPA, facturación automática y contabilidad exportable a Excel.
+5. App propia del municipio en App Store y Google Play.
+
+Tarifa fija, 0 € de comisión por reserva, sin permanencia y en marcha en 48 horas.
+
+Software para ayuntamientos: https://www.reservadeportes.com/ayuntamientos/
+
+#ayuntamientos #gestiondeportiva #deportemunicipal #instalacionesdeportivas #administracionpublica
