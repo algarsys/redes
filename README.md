@@ -60,6 +60,18 @@ herramientas/reel-escenas.py:
 Con ffmpeg: recorte del panel crop=730:520:486:176 escalado a 1000x712 en 40:500, y del móvil crop=306:626:147:138 en
 60:1236 (los tiempos de cada toque quedan en demo.json). Ejemplo: publicaciones/2026-12-02-reservadeportes-reel-demo-panel.
 
+## Reel de ReservaDeportes con el teclado de acceso
+
+`herramientas/graba-teclado-reservadeportes.js` graba el paso 2 de la demo en modo teclado (código antes de hora, a su hora y al acabar) y `plantilla-reel-teclado.html` es el fondo: los recortes y posiciones están en su comentario. Ejemplo: publicaciones/2026-12-23-reservadeportes-reel-teclado.
+
+## Reel de retos con cuenta atrás (Tira y afloja)
+
+`plantilla-reel-reloj.html` ("¿Qué hora es?", 3 rondas) se saca fotograma a fotograma, ya dentro de la zona segura (no pasa por encoge-reel.sh):
+
+    node herramientas/reel-reloj.js marcas/tirayafloja/plantilla-reel-reloj.html datos.json reel.mp4 portada.jpg 2.19
+
+Reto de dibujos con valor escondido: `plantilla-reto-iconos.html` (estrella, regalo, árbol).
+
 ## Zona segura de los reels (obligatorio)
 
 En los móviles altos, Instagram y sobre todo Facebook rellenan la pantalla con el vídeo 9:16 y recortan unos 100 px

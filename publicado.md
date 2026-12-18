@@ -59,3 +59,15 @@
 | 2026-12-16 | 19:30 | Tira y afloja | Imagen | Juego de la semana: Trazos de letras y números | publicaciones/2026-12-16-tirayafloja-juego-trazos |
 | 2026-12-18 | 19:30 | Tira y afloja | Carrusel (7) | Última semana antes de Navidad: 5 juegos (Duelo de preguntas, Penaltis, Crucigrama de cuentas, Sing and dance, Colorea por código) | publicaciones/2026-12-18-tirayafloja-antes-de-navidad |
 | 2026-12-18 | 14:00 | PadelMagic | Carrusel (5) | Tres modelos: ECO Standard, Panorámica y Top Professional | publicaciones/2026-12-18-padelmagic-tres-modelos |
+| 2026-12-21 | 19:30 | Tira y afloja | Reel (retos con cuenta atrás, música) | ¿Qué hora es? 3 relojes, 3 segundos (El reloj) | publicaciones/2026-12-21-tirayafloja-reel-reloj |
+| 2026-12-23 | 19:30 | Tira y afloja | Carrusel (7) | Vacaciones: 5 juegos de mesa de toda la vida (Parejas, Hundir la flota, Conecta 4, Serpientes y escaleras, Damas) | publicaciones/2026-12-23-tirayafloja-juegos-de-mesa |
+| 2026-12-25 | 19:30 | Tira y afloja | Imagen | Reto de Navidad con dibujos, 5º y 6º (solución 34) | publicaciones/2026-12-25-tirayafloja-reto-navidad |
+| 2026-12-21 | 13:30 | ReservaDeportes | Carrusel (5) | Para clubes: partidos abiertos, cancelación automática y torneos | publicaciones/2026-12-21-reservadeportes-partidos-abiertos |
+| 2026-12-23 | 13:30 | ReservaDeportes | Reel (demo interactiva, paso 2 con teclado; música) | El código es correcto, ¿por qué no abre? (teclado inteligente) | publicaciones/2026-12-23-reservadeportes-reel-teclado |
+| 2026-12-23 | 10:00 | ReservaDeportes (LinkedIn) | Documento PDF (5) | Clubes: cómo llenar las horas valle | publicaciones/2026-12-23-reservadeportes-linkedin-partidos-abiertos |
+| 2026-12-25 | 13:30 | ReservaDeportes | Imagen | Navidad: hoy descansamos todos, las reservas no | publicaciones/2026-12-25-reservadeportes-navidad |
+| 2026-12-21 | 21:00 | PadelMagic | Imagen (dato) | Plataforma elevada: 624 apoyos regulables | publicaciones/2026-12-21-padelmagic-plataforma-elevada |
+| 2026-12-23 | 21:00 | PadelMagic | Imagen (proyecto) | Proyecto: Gym Breeze, Tiflis (césped rosa) | publicaciones/2026-12-23-padelmagic-gym-breeze-tbilisi |
+| 2026-12-25 | 18:00 | PadelMagic | Imagen (equipo) | Felices fiestas del equipo | publicaciones/2026-12-25-padelmagic-felices-fiestas |
+| 2026-12-22 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (6) | EN: Our courts: ECO Standard, Panorama, Top Professional (serie 4) | publicaciones/2026-12-22-padelmagic-linkedin-our-courts |
+| 2026-12-24 | 09:15 | PadelMagic (LinkedIn) | Imagen (proyecto) | EN: Proyecto Tape Design Padel Center, Austria (Top Professional; demuestra la serie 4) | publicaciones/2026-12-24-padelmagic-linkedin-tape-design-austria |

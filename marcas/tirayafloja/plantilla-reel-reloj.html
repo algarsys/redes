@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Reel "¿Qué hora es?" (1080x1920): intro, relojes con cuenta atrás y respuesta, y final con la captura del juego.
+     Se saca fotograma a fotograma con herramientas/reel-reloj.js. Todo dentro de los 860 px centrales (zona segura).
+     window.monta(d) y window.escena(t). d: {"gancho":"...","sub":"...","rondas":[{"nivel":"Fácil","h":4,"m":30,"texto":"Las cuatro y media","fondo":"#2E7BF6"}],"pregunta":"...","web":"..."} -->
+<style>
+@font-face{font-family:'Baloo 2';font-weight:600;src:url('fuentes/baloo2-latin-600.woff2') format('woff2')}
+@font-face{font-family:'Baloo 2';font-weight:700;src:url('fuentes/baloo2-latin-700.woff2') format('woff2')}
+@font-face{font-family:'Baloo 2';font-weight:800;src:url('fuentes/baloo2-latin-800.woff2') format('woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'Baloo 2','Trebuchet MS',Arial,sans-serif;color:#fff;position:relative;text-align:center;-webkit-font-smoothing:antialiased}
+.abs{position:absolute;left:110px;right:110px}
+.marca{top:210px;display:flex;align-items:center;justify-content:center;gap:20px;font-weight:800;font-size:56px}
+.marca svg{width:124px;height:124px;background:#fff;border-radius:30px;padding:7px}
+#tit{top:350px;font-weight:800;font-size:130px;line-height:.94;letter-spacing:-3px}
+#sub{top:540px;font-weight:700;font-size:60px;line-height:1.1}
+#rel{position:absolute;left:190px;top:700px;width:700px;height:700px}
+#niv{top:350px}
+#niv span{display:inline-block;padding:10px 40px 4px;border-radius:999px;background:#FFD23F;color:#1D2B3A;font-weight:800;font-size:52px}
+#cta{top:460px;font-weight:800;font-size:120px;line-height:1;letter-spacing:-2px}
+#bar{position:absolute;left:240px;top:640px;width:600px;height:26px;border-radius:13px;background:rgba(255,255,255,.28);overflow:hidden}
+#bar i{display:block;height:100%;background:#FFD23F;border-radius:13px}
+#res{top:1420px}
+#res b{display:inline-block;padding:20px 40px 10px;border-radius:30px;background:#fff;color:#1D2B3A;font-weight:800;font-size:66px;line-height:1.02}
+#tab{position:absolute;left:120px;top:690px;width:840px;background:#1D2B3A;border-radius:36px;padding:18px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+#tab img{display:block;width:100%;border-radius:20px}
+#web{top:1330px;font-weight:800;font-size:82px}
+#gr{top:1440px}
+#gr span{display:inline-block;padding:12px 40px 5px;border-radius:999px;background:#FFD23F;color:#1D2B3A;font-weight:800;font-size:46px}
+</style></head>
+<body>
+<div class="abs marca"><svg viewBox="0 0 512 512"><path d="M0 110a110 110 0 0 1 110-110h146v512H110A110 110 0 0 1 0 402Z" fill="#2E7BF6"/><path d="M256 0h146a110 110 0 0 1 110 110v292a110 110 0 0 1-110 110H256Z" fill="#E0329E"/><path d="M127 174v164M45 256h164" stroke="#fff" stroke-width="43" stroke-linecap="round"/><path d="M328 197 L440 315 M440 197 L328 315" stroke="#fff" stroke-width="43" stroke-linecap="round"/></svg>tirayafloja.com</div>
+<div class="abs" id="tit"></div><div class="abs" id="sub"></div>
+<div class="abs" id="niv"><span></span></div><div class="abs" id="cta">¿Qué hora es?</div><div id="bar"><i></i></div>
+<div id="rel"></div><div class="abs" id="res"><b></b></div>
+<div id="tab"><img src="capturas/reloj.jpg"></div><div class="abs" id="web"></div><div class="abs" id="gr"><span>5 partidas gratis</span></div>
+<script>
+var $ = function (i) { return document.getElementById(i); }, D, INTRO = 2.2, PREG = 3.2, RESP = 1.3, FIN = 3.6;
+var s = '<svg viewBox="0 0 400 400" width="700" height="700"><circle cx="200" cy="206" r="188" fill="#000" opacity=".16"/><circle cx="200" cy="200" r="186" fill="#fff" stroke="#1D2B3A" stroke-width="14"/>';
+for (var i = 0; i < 60; i++) { var g = i % 5 === 0; s += '<line x1="200" y1="' + 24 + '" x2="200" y2="' + (g ? 44 : 33) + '" stroke="#1D2B3A" stroke-width="' + (g ? 6 : 2) + '" transform="rotate(' + i * 6 + ' 200 200)"/>'; }
+for (i = 1; i <= 12; i++) { var a = i * Math.PI / 6; s += '<text x="' + (200 + 132 * Math.sin(a)) + '" y="' + (213 - 132 * Math.cos(a)) + '" text-anchor="middle" font-size="38" font-weight="800" font-family="Baloo 2" fill="#1D2B3A">' + i + '</text>'; }
+s += '<line id="hh" x1="200" y1="200" x2="200" y2="122" stroke="#2E7BF6" stroke-width="17" stroke-linecap="round"/><line id="mm" x1="200" y1="200" x2="200" y2="92" stroke="#E8344E" stroke-width="10" stroke-linecap="round"/><circle cx="200" cy="200" r="13" fill="#1D2B3A"/></svg>';
+$('rel').innerHTML = s;
+function hora(min) { $('hh').setAttribute('transform', 'rotate(' + min * .5 + ' 200 200)'); $('mm').setAttribute('transform', 'rotate(' + min * 6 + ' 200 200)'); }
+function ver(l) { ['tit', 'sub', 'niv', 'cta', 'bar', 'rel', 'res', 'tab', 'web', 'gr'].forEach(function (k) { $(k).style.visibility = l.indexOf(k) < 0 ? 'hidden' : 'visible'; }); }
+function pop(el, t) { var k = Math.max(0, Math.min(1, t / .28)), e = 1 + 1.9 * Math.pow(k - 1, 3) + .9 * Math.pow(k - 1, 2); el.style.transform = 'scale(' + (k >= 1 ? 1 : Math.max(0, e)) + ')'; }
+window.monta = function (d) { D = d; D.total = INTRO + d.rondas.length * (PREG + RESP) + FIN; return D.total; };
+window.escena = function (t) {
+  var n = D.rondas.length, R = PREG + RESP;
+  if (t < INTRO) {
+    document.body.style.background = '#1D2B3A'; ver(['tit', 'sub', 'rel']); $('tit').textContent = D.gancho; $('sub').textContent = D.sub;
+    var r0 = D.rondas[0], f = r0.h * 60 + r0.m, k = 1 - Math.pow(1 - t / INTRO, 2); hora(f - 720 * (1 - k)); $('tit').style.transform = ''; return;
+  }
+  t -= INTRO;
+  if (t < n * R) {
+    var i = Math.floor(t / R), u = t - i * R, r = D.rondas[i], f = r.h * 60 + r.m;
+    document.body.style.background = r.fondo; var an = i ? D.rondas[i - 1].h * 60 + D.rondas[i - 1].m : f, k = Math.min(1, u / .35); k = 1 - Math.pow(1 - k, 3); hora(an + (f - an) * k);
+    $('niv').firstChild.textContent = (i + 1) + '. ' + r.nivel;
+    var q = u < PREG; ver(q ? ['niv', 'cta', 'bar', 'rel'] : ['niv', 'cta', 'rel', 'res']);
+    $('bar').firstChild.style.width = Math.max(0, 100 * (1 - Math.max(0, u - .35) / (PREG - .35))) + '%';
+    if (!q) { $('res').firstChild.textContent = r.texto; pop($('res'), u - PREG); } return;
+  }
+  t -= n * R; document.body.style.background = '#7B53C1'; ver(['tit', 'tab', 'web', 'gr']); $('tit').textContent = D.pregunta; $('web').textContent = D.web; pop($('tab'), t + .05);
+};
+</script>
+</body></html>

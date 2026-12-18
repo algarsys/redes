@@ -1,0 +1,13 @@
+Una pista de pádel vacía a las cuatro de la tarde no se recupera: esa hora ya no se vende.
+
+En muchos casos hay jugadores que querrían jugar, pero les falta completar el partido. Tres funciones ayudan a un club a cubrir esos huecos:
+
+1. Partidos abiertos por nivel. El socio ve los partidos de su nivel y se une desde la web o la app del club.
+2. Cancelación automática. Si el partido no se completa, se cancela solo y la pista no se pierde. El panel muestra cuántos jugadores faltan.
+3. Torneos automáticos. Liguilla, cuadro directo y consolación, con resultados en vivo y ranking del club.
+
+En ReservaDeportes todo esto funciona en la misma plataforma que las reservas, los pagos, la luz y el acceso a la pista. El club trabaja con un solo panel y con su propia marca. Tarifa fija, 0 € de comisión por reserva, sin permanencia y en marcha en 48 horas.
+
+Más información para clubes privados: https://www.reservadeportes.com/club-privado/
+
+#clubdepadel #padel #gestiondeportiva #softwaredereservas #instalacionesdeportivas

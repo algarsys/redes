@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Reto de dibujos con valor escondido, 1080x1350. Cada fila: dibujos y signos, y el resultado.
+     Datos: {"etiqueta":"Reto de Navidad","cursos":"5º y 6º","titulo":"¿Cuánto da la última?","filas":[["estrella","+","estrella","+","estrella","=","30"],...],"pie":"..."}
+     Dibujos: estrella, regalo, arbol. -->
+<style>
+@font-face{font-family:'Baloo 2';font-weight:600;src:url('fuentes/baloo2-latin-600.woff2') format('woff2')}
+@font-face{font-family:'Baloo 2';font-weight:700;src:url('fuentes/baloo2-latin-700.woff2') format('woff2')}
+@font-face{font-family:'Baloo 2';font-weight:800;src:url('fuentes/baloo2-latin-800.woff2') format('woff2')}
+:root{--tinta:#1D2B3A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:'Baloo 2','Trebuchet MS',Arial,sans-serif;color:#fff;background:#0F6B4F;-webkit-font-smoothing:antialiased;padding:56px 60px 0;position:relative}
+.marca{display:flex;align-items:center;gap:20px;font-weight:800;font-size:46px}
+.marca svg{width:104px;height:104px}
+.etqs{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.etq{padding:8px 24px 4px;border-radius:999px;font-weight:800;font-size:30px;background:#E0329E;color:#fff}
+.etq.c{background:#FFD23F;color:var(--tinta)}
+h1{margin-top:30px;font-weight:800;font-size:98px;line-height:.95;letter-spacing:-2px}
+.filas{margin-top:34px;display:grid;gap:20px}
+.f{height:188px;display:flex;align-items:center;justify-content:center;gap:24px;background:#fff;border-radius:32px;color:var(--tinta);font-weight:800;font-size:92px;line-height:1;box-shadow:0 7px 0 rgba(0,0,0,.18)}
+.f svg{width:138px;height:138px;flex:none}
+.f span{padding-top:14px}
+.f.ult{background:#FFD23F}
+.f.ult .r{color:#E0329E}
+.pie{position:absolute;left:60px;right:60px;bottom:44px;font-weight:700;font-size:38px;line-height:1.15}
+</style></head>
+<body>
+<div class="marca"><svg viewBox="0 0 512 512"><path d="M0 110a110 110 0 0 1 110-110h146v512H110A110 110 0 0 1 0 402Z" fill="#2E7BF6"/><path d="M256 0h146a110 110 0 0 1 110 110v292a110 110 0 0 1-110 110H256Z" fill="#E0329E"/><path d="M127 174v164M45 256h164" stroke="#fff" stroke-width="43" stroke-linecap="round"/><path d="M328 197 L440 315 M440 197 L328 315" stroke="#fff" stroke-width="43" stroke-linecap="round"/></svg>tirayafloja.com<span class="etqs"><span class="etq" id="etq"></span><span class="etq c" id="cur"></span></span></div>
+<h1 id="tit"></h1><div class="filas" id="filas"></div><p class="pie" id="pie"></p>
+<script>
+var D = {
+ estrella: '<svg viewBox="0 0 100 100"><defs><linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset="1" stop-color="#F2A900"/></linearGradient></defs><path d="M50 6l13.2 27.6 30.3 4-22.1 21 5.5 30.1L50 74.200 23.100 88.700l5.500-30.100L6.500 37.600l30.300-4z" fill="url(#e)" stroke="#C98400" stroke-width="3" stroke-linejoin="round"/><path d="M50 16l9.500 20.500L50 50z" fill="#fff" opacity=".35"/></svg>',
+ regalo: '<svg viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0506A"/><stop offset="1" stop-color="#C21F3D"/></linearGradient></defs><rect x="14" y="44" width="72" height="48" rx="5" fill="url(#g)"/><rect x="8" y="30" width="84" height="18" rx="5" fill="#E33A55"/><rect x="8" y="45" width="84" height="4" fill="#000" opacity=".12"/><rect x="42" y="30" width="16" height="62" fill="#FFD23F"/><path d="M50 30C40 8 18 8 22 21c2 8 16 9 28 9zM50 30c10-22 32-22 28-9-2 8-16 9-28 9z" fill="#FFD23F" stroke="#D9A400" stroke-width="3" stroke-linejoin="round"/></svg>',
+ arbol: '<svg viewBox="0 0 100 100"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#37B46A"/><stop offset="1" stop-color="#1C7F45"/></linearGradient></defs><rect x="43" y="80" width="14" height="15" rx="2" fill="#8A5A34"/><path d="M50 8L72 36H62L80 59H69L90 83H10L31 59H20L38 36H28z" fill="url(#a)" stroke="#146236" stroke-width="2.500" stroke-linejoin="round"/><circle cx="44" cy="33" r="4" fill="#FFD23F"/><circle cx="57" cy="49" r="4.500" fill="#E0329E"/><circle cx="38" cy="58" r="4.500" fill="#2E7BF6"/><circle cx="64" cy="71" r="5" fill="#FFD23F"/><circle cx="33" cy="75" r="5" fill="#E33A55"/><path d="M50 1l2.700 5.500 6 .9-4.300 4.200 1 6L50 14.800l-5.400 2.800 1-6-4.300-4.200 6-.9z" fill="#FFD23F"/></svg>'
+};
+window.pinta = function (d) {
+  document.getElementById('etq').textContent = d.etiqueta; document.getElementById('cur').textContent = d.cursos;
+  document.getElementById('tit').textContent = d.titulo; document.getElementById('pie').textContent = d.pie;
+  document.getElementById('filas').innerHTML = d.filas.map(function (f, i) {
+    return '<div class="f' + (i === d.filas.length - 1 ? ' ult' : '') + '">' + f.map(function (x, j) { return D[x] || '<span' + (j === f.length - 1 ? ' class="r"' : '') + '>' + x + '</span>'; }).join('') + '</div>';
+  }).join('');
+};
+</script>
+</body></html>

@@ -1,0 +1,11 @@
+El código es correcto. ¿Por qué no abre la puerta?
+
+Porque son las 17:45 y la reserva empieza a las 18:00. Con el teclado inteligente, el código de cada reserva solo vale en su franja: antes de la hora, rechazado; a su hora, la puerta se abre; cuando acaba la reserva, deja de valer.
+
+Sin llaves que repartir ni códigos que cambiar a mano, y cada intento queda registrado con su hora en el control de accesos. Para polideportivos municipales, clubes y comunidades.
+
+Es la demo interactiva de nuestra web: pruébala sin registrarte en reservadeportes.com (enlace en el perfil).
+
+¿Quién guarda las llaves de vuestras pistas? Cuéntanoslo en comentarios.
+
+#controldeaccesos #polideportivo #ayuntamientos #instalacionesdeportivas #clubdepadel #padel #gestiondeportiva #deportemunicipal #reservasonline

@@ -3,6 +3,7 @@
 <!-- ReservaDeportes, diapositiva 1080x1350. El texto entre *asteriscos* sale en naranja. Datos según el tipo:
      {"tipo":"portada","etiqueta":"Para ayuntamientos","titulo":"Tu polideportivo, *sin llaves*.","sub":"...","foto":"capturas/shot_landing.webp"}
      {"tipo":"punto","num":"1","titulo":"...","sub":"...","foto":"...","alta":true}   (alta: la foto es vertical, de móvil)
+     {"tipo":"portada","titulo":"...","sub":"...","fotos":["capturas/movil-1.png","..."]}   (varias pantallas de móvil en fila)
      {"tipo":"novedad","etiqueta":"Novedad","titulo":"...","sub":"..."}
      {"tipo":"final","titulo":"...","sub":"..."} -->
 <link rel="stylesheet" href="comun.css">
@@ -18,9 +19,12 @@ h1{font-size:88px;margin-top:44px}
 .portada h1{font-size:100px;margin-top:22px}
 .foto{position:absolute;left:70px;right:70px;bottom:90px;display:flex;justify-content:center;align-items:flex-end}
 .foto img{display:block;max-width:100%;max-height:560px;border-radius:24px;box-shadow:0 40px 90px -30px rgba(7,48,78,.45);background:#fff}
-.alta .foto img{max-height:640px;border-radius:36px}
+.alta .foto img{max-height:740px;border-radius:36px}
 .portada .foto{bottom:70px}
 .portada .foto img{max-height:440px}
+.portada.grande .foto img{max-height:570px}
+.varias .foto{gap:34px}
+.varias .foto img{max-height:500px;max-width:32%;border-radius:32px}
 .final{text-align:center;padding-top:150px}
 .final .logo{padding:26px 40px}
 .final .logo img{height:150px}
@@ -53,9 +57,9 @@ function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&
 function ma(s) { return esc(s).replace(/\*([^*]+)\*/g, '<span class="o">$1</span>'); }
 window.pinta = function (d) {
   var b = document.body, c = document.getElementById('cuerpo'), n = document.getElementById('num');
-  b.className = d.tipo + (d.alta ? ' alta' : '') + (/portada|final|novedad/.test(d.tipo) ? ' oscuro' : '');
+  b.className = d.tipo + (d.alta ? ' alta' : '') + (d.fotos ? ' varias' : '') + (d.grande ? ' grande' : '') + (/portada|final|novedad/.test(d.tipo) ? ' oscuro' : '');
   if (d.num) { n.textContent = d.num; n.classList.remove('oculto'); }
-  var foto = d.foto ? '<div class="foto"><img src="' + d.foto + '" alt=""></div>' : '';
+  var foto = d.foto ? '<div class="foto"><img src="' + d.foto + '" alt=""></div>' : d.fotos ? '<div class="foto">' + d.fotos.map(function (f) { return '<img src="' + f + '" alt="">'; }).join('') + '</div>' : '';
   if (d.tipo === 'portada' || d.tipo === 'punto') {
     c.innerHTML = (d.etiqueta ? '<span class="etq">' + esc(d.etiqueta) + '</span>' : '') + '<h1>' + ma(d.titulo) + '</h1>' + (d.sub ? '<p class="sub">' + ma(d.sub) + '</p>' : '') + foto;
   } else if (d.tipo === 'novedad') {
