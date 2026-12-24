@@ -68,7 +68,7 @@
 | 2026-12-25 | 13:30 | ReservaDeportes | Imagen | Navidad: hoy descansamos todos, las reservas no | publicaciones/2026-12-25-reservadeportes-navidad |
 | 2026-12-21 | 21:00 | PadelMagic | Imagen (dato) | Plataforma elevada: 624 apoyos regulables | publicaciones/2026-12-21-padelmagic-plataforma-elevada |
 | 2026-12-23 | 21:00 | PadelMagic | Imagen (proyecto) | Proyecto: Gym Breeze, Tiflis (césped rosa) | publicaciones/2026-12-23-padelmagic-gym-breeze-tbilisi |
-| 2026-12-25 | 18:00 | PadelMagic | Imagen (equipo) | Felices fiestas del equipo | publicaciones/2026-12-25-padelmagic-felices-fiestas |
+| 2026-12-25 | 18:00 | PadelMagic | Imagen (equipo) | NO SALE (en borrador; Cris no quiere nada el 25): Felices fiestas del equipo | publicaciones/2026-12-25-padelmagic-felices-fiestas |
 | 2026-12-22 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (6) | EN: Our courts: ECO Standard, Panorama, Top Professional (serie 4) | publicaciones/2026-12-22-padelmagic-linkedin-our-courts |
 | 2026-12-24 | 09:15 | PadelMagic (LinkedIn) | Imagen (proyecto) | EN: Proyecto Tape Design Padel Center, Austria (Top Professional; demuestra la serie 4) | publicaciones/2026-12-24-padelmagic-linkedin-tape-design-austria |
 | 2026-12-24 | 13:56 | PadelMagic (Instagram) | Reel (música propia) | EN: Merry Christmas. Behind every court there is someone (fabrica, lleva, monta, usa; plataforma y cubierta) | publicaciones/2026-12-24-padelmagic-reel-merry-christmas |
