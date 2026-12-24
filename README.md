@@ -15,6 +15,7 @@ Imágenes y vídeos que se publican en Instagram y Facebook de las marcas de Alg
     node herramientas/foto.js marcas/tirayafloja/plantilla-juego.html salida.png 1080 1350 '{"id":"camellos","nombre":"Carrera de camellos","desc":"...","cursos":"1º a 6º de Primaria"}'
 
 Formatos: feed 1080x1350 (4:5) o 1080x1080; carrusel de hasta 10 imágenes; Reel 1080x1920 en MP4 con portada JPG.
+Instagram admite como máximo 5 hashtags por publicación (desde diciembre de 2025).
 
 ## Enlace público de un archivo
 

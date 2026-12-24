@@ -71,3 +71,6 @@
 | 2026-12-25 | 18:00 | PadelMagic | Imagen (equipo) | Felices fiestas del equipo | publicaciones/2026-12-25-padelmagic-felices-fiestas |
 | 2026-12-22 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (6) | EN: Our courts: ECO Standard, Panorama, Top Professional (serie 4) | publicaciones/2026-12-22-padelmagic-linkedin-our-courts |
 | 2026-12-24 | 09:15 | PadelMagic (LinkedIn) | Imagen (proyecto) | EN: Proyecto Tape Design Padel Center, Austria (Top Professional; demuestra la serie 4) | publicaciones/2026-12-24-padelmagic-linkedin-tape-design-austria |
+| 2026-12-24 | 13:56 | PadelMagic (Instagram) | Reel (música propia) | EN: Merry Christmas. Behind every court there is someone (fabrica, lleva, monta, usa; plataforma y cubierta) | publicaciones/2026-12-24-padelmagic-reel-merry-christmas |
+| 2026-12-24 | 13:58 | PadelMagic (LinkedIn) | Vídeo | EN: el mismo reel de Navidad | publicaciones/2026-12-24-padelmagic-reel-merry-christmas |
+| 2026-12-24 | 14:00 | PadelMagic (Instagram) | Carrusel (5) | EN: Which one are you? Merry Christmas (árbol hecho de pistas) | publicaciones/2026-12-24-padelmagic-carrusel-merry-christmas |
