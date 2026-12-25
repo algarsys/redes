@@ -74,3 +74,15 @@
 | 2026-12-24 | 13:56 | PadelMagic (Instagram) | Reel (música propia) | EN: Merry Christmas. Behind every court there is someone (fabrica, lleva, monta, usa; plataforma y cubierta) | publicaciones/2026-12-24-padelmagic-reel-merry-christmas |
 | 2026-12-24 | 13:58 | PadelMagic (LinkedIn) | Vídeo | EN: el mismo reel de Navidad | publicaciones/2026-12-24-padelmagic-reel-merry-christmas |
 | 2026-12-24 | 14:00 | PadelMagic (Instagram) | Carrusel (5) | EN: Which one are you? Merry Christmas (árbol hecho de pistas) | publicaciones/2026-12-24-padelmagic-carrusel-merry-christmas |
+| 2026-12-28 | 19:30 | Tira y afloja | Reel (gancho y música) | Naranja marca primero. ¿Remonta Azul? (partida de Tira y afloja, 8 a 3) | publicaciones/2026-12-28-tirayafloja-reel-remontada |
+| 2026-12-30 | 19:30 | Tira y afloja | Imagen | Juego de la semana: El robot perdido | publicaciones/2026-12-30-tirayafloja-juego-robot |
+| 2027-01-01 | 19:30 | Tira y afloja | Imagen | Primer reto de 2027: 27 + 45, 2027 − 1999, 10 % de 2027 (2º, 4º, 6º) | publicaciones/2027-01-01-tirayafloja-reto-2027 |
+| 2026-12-28 | 13:30 | ReservaDeportes | Reel (demo interactiva, paso 1 con tarifa; música) | Misma pista, misma hora. ¿Por qué cambia el precio? (empadronado y no empadronado) | publicaciones/2026-12-28-reservadeportes-reel-tarifas |
+| 2026-12-30 | 13:30 | ReservaDeportes | Imagen (antes y ahora) | Piscinas municipales: la piscina, sin fichas | publicaciones/2026-12-30-reservadeportes-piscinas-antes-ahora |
+| 2026-12-30 | 10:00 | ReservaDeportes (LinkedIn) | Vídeo | Ayuntamientos: tarifas de empadronado aplicadas solas (demo) | publicaciones/2026-12-30-reservadeportes-linkedin-tarifas |
+| 2027-01-01 | 13:30 | ReservaDeportes | Carrusel (7) | 5 propósitos para tu instalación en 2027 (y la intranet, muy pronto) | publicaciones/2027-01-01-reservadeportes-propositos-2027 |
+| 2026-12-28 | 14:00 | PadelMagic | Imagen (dato) | Cubiertas ARC-TOP: 23.200 mm de luz libre | publicaciones/2026-12-28-padelmagic-cubiertas |
+| 2026-12-29 | 09:15 | PadelMagic (LinkedIn) | Documento PDF (6) | EN: Padel court covers: ARC-TOP (serie 5) | publicaciones/2026-12-29-padelmagic-linkedin-covers |
+| 2026-12-30 | 14:00 | PadelMagic | Imagen (persona) | Persona: Javier, Jefe de Producción (taller de Valladolid) | publicaciones/2026-12-30-padelmagic-persona-javier |
+| 2026-12-31 | 16:00 | PadelMagic (IG, FB y LinkedIn) | Reel | Felicitación de año nuevo (programada por la marca, no desde aquí) | - |
+| 2027-01-01 | 15:00 | PadelMagic | Imagen (proyecto) | Proyecto: Ingarö, Suecia (pista outdoor en el archipiélago de Estocolmo) | publicaciones/2027-01-01-padelmagic-ingaro-suecia |

@@ -1,0 +1,12 @@
+Mismo polideportivo, misma pista, misma hora. Dos precios distintos.
+
+Muchos ayuntamientos distinguen tarifas: empadronados, no empadronados, abonados o socios. Aplicarlas a mano en taquilla obliga a comprobar cada caso.
+
+En ReservaDeportes, cada ayuntamiento configura sus tarifas y el sistema aplica la que corresponde a cada usuario al reservar. El equipo municipal valida el empadronamiento desde el panel y, a partir de ahí, el vecino paga su tarifa en cada reserva desde el móvil. La reserva entra en el panel en directo, con la ocupación y los ingresos del día.
+
+El vídeo es la demo interactiva de nuestra web, con precios de ejemplo. Se puede probar sin registro:
+https://www.reservadeportes.com/demo-interactiva/
+
+Tarifa fija, 0 € de comisión por reserva, sin permanencia y en marcha en 48 horas.
+
+#ayuntamientos #gestiondeportiva #deportemunicipal #administracionpublica

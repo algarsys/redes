@@ -65,6 +65,10 @@ Con ffmpeg: recorte del panel crop=730:520:486:176 escalado a 1000x712 en 40:500
 
 `herramientas/graba-teclado-reservadeportes.js` graba el paso 2 de la demo en modo teclado (código antes de hora, a su hora y al acabar) y `plantilla-reel-teclado.html` es el fondo: los recortes y posiciones están en su comentario. Ejemplo: publicaciones/2026-12-23-reservadeportes-reel-teclado.
 
+## Reel de ReservaDeportes con las tarifas (empadronado / no empadronado)
+
+`herramientas/graba-tarifa-reservadeportes.js` graba el paso 1 de la demo cambiando la tarifa en "Tu reserva" y `plantilla-reel-tarifa.html` es el fondo (hueco alto para el móvil y el selector; recorte y posición en su comentario). Ejemplo: publicaciones/2026-12-28-reservadeportes-reel-tarifas.
+
 ## Reel de retos con cuenta atrás (Tira y afloja)
 
 `plantilla-reel-reloj.html` ("¿Qué hora es?", 3 rondas) se saca fotograma a fotograma, ya dentro de la zona segura (no pasa por encoge-reel.sh):
@@ -85,6 +89,8 @@ publicarse. La portada (portada.jpg) igual: 860 px de ancho centrados sobre el c
 
 - `datos.md`: lo único que se puede afirmar (modelos, estructura, montaje, estilo). Leer antes de escribir nada.
 - `proyectos.json` y `proyectos/<slug>.jpg`: 89 proyectos de padelmagic.es con su texto, país, modelo y enlace (las fotos ya llevan la marca de agua). Sin los de Alemania ni Liverpool.
+- `cubiertas/`: renders de la cubierta ARC-TOP de la web (con marca de agua; `estructura.jpg` no la lleva).
+- En el tipo dato, "tam" ajusta el tamaño de una cifra larga (por ejemplo "23.200 mm" con tam 160).
 - `fabrica/` (nave, corte, soldadura, pintura, carga) y `modelos/` (renders y fotos de los modelos).
 - `logo-blanco.png`: logo en blanco para fondo azul, siempre grande.
 - Plantillas 1080x1350: `plantilla-proyecto.html` (foto arriba y franja azul con logo, título y una línea) y `plantilla-carrusel.html` (tipos portada, paso y final; en LinkedIn se publica como documento PDF con linkedinData.publishImagesAsPDF).

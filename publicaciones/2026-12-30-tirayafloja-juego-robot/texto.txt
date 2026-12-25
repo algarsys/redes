@@ -1,0 +1,11 @@
+Juego de la semana: El robot perdido.
+
+Cada equipo escribe con flechas el camino de su robot hasta la estrella. Seis retos en el mismo tablero: llegar a la meta, esquivar obstáculos, usar repeticiones, recoger tuercas, hacerlo con las instrucciones justas y arreglar un programa que falla.
+
+Programación sin escribir código, de Infantil a 6º de Primaria, en la pizarra digital o en la tablet. En vacaciones, también para jugar en casa.
+
+¿Cuántas flechas necesita vuestro robot? Cuéntanoslo en comentarios.
+
+Pruébalo en tirayafloja.com (enlace en el perfil). 5 partidas gratis.
+
+#programacion #pensamientocomputacional #educacioninfantil #primaria #pizarradigital #maestros #juegoseducativos #aprenderjugando #familias
