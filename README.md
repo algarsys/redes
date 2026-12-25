@@ -77,6 +77,13 @@ Con ffmpeg: recorte del panel crop=730:520:486:176 escalado a 1000x712 en 40:500
 
 Reto de dibujos con valor escondido: `plantilla-reto-iconos.html` (estrella, regalo, árbol).
 
+## Reel de Une los puntos a pantalla casi completa (Tira y afloja)
+
+El formato que mejor ha funcionado (Reel del 26 de noviembre: 50.000 personas, 20 s de visionado medio): la partida grande, una pregunta corta arriba y el dibujo que sale al final. `herramientas/graba-unepuntos.js` juega la partida en tirayafloja.com (cada ronda, un dibujo y un modo: de 2 en 2, hacia atrás, letras) y `herramientas/reel-puntos.sh` la monta sobre `plantilla-reel-puntos.html`. Este formato deja ya los márgenes (60 px a los lados, todo por encima de y=1500) y no pasa por encoge-reel.sh. Cada grabación gasta una partida gratis de la web desde esta máquina.
+
+    node herramientas/graba-unepuntos.js /tmp/vpuntos 380 3
+    herramientas/reel-puntos.sh fondo.png /tmp/vpuntos/video.webm desde hasta reel.mp4
+
 ## Zona segura de los reels (obligatorio)
 
 En los móviles altos, Instagram y sobre todo Facebook rellenan la pantalla con el vídeo 9:16 y recortan unos 100 px

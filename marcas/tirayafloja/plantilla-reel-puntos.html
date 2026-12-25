@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Fondo de Reel 1080x1920 al estilo del Reel de Une los puntos que mejor ha funcionado: la partida casi a pantalla
+     completa, una pregunta corta arriba y nada más. Con herramientas/reel-puntos.sh: el panel azul de la partida
+     (recorte 620x720 en x=15 y=85 del vídeo 1280x800) escalado a 960x1115 en x=60 y=360. Lo importante queda por
+     encima de y=1500 (abajo Instagram pone el nombre y el texto) y a más de 60 px de los lados.
+     Datos: {"gancho":"¿Qué dibujo sale?","sub":"Adivínalo antes del último punto"} -->
+<style>
+@font-face{font-family:'Baloo 2';font-weight:700;src:url('fuentes/baloo2-latin-700.woff2') format('woff2')}
+@font-face{font-family:'Baloo 2';font-weight:800;src:url('fuentes/baloo2-latin-800.woff2') format('woff2')}
+:root{--tinta:#1D2B3A;--azul:#2E7BF6;--rosa:#E0329E}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:'Baloo 2','Trebuchet MS',Arial,sans-serif;color:var(--tinta);background:#FFF4D6;-webkit-font-smoothing:antialiased;position:relative}
+.top{position:absolute;left:110px;right:110px;top:118px;text-align:center}
+h1{font-weight:800;font-size:104px;line-height:.98;letter-spacing:-1px}
+.sub{margin-top:10px;font-weight:700;font-size:44px;line-height:1.1;color:var(--rosa)}
+.hueco{position:absolute;left:52px;top:352px;width:976px;height:1131px;border-radius:34px;background:var(--tinta)}
+.marca{position:absolute;left:0;right:0;top:1520px;display:flex;justify-content:center;align-items:center;gap:20px;font-weight:700;font-size:52px}
+.marca svg{width:96px;height:96px}
+</style></head>
+<body>
+<div class="top"><h1 id="gancho"></h1><p class="sub" id="sub"></p></div>
+<div class="hueco"></div>
+<div class="marca"><svg viewBox="0 0 512 512"><path d="M0 110a110 110 0 0 1 110-110h146v512H110A110 110 0 0 1 0 402Z" fill="#2E7BF6"/><path d="M256 0h146a110 110 0 0 1 110 110v292a110 110 0 0 1-110 110H256Z" fill="#E0329E"/><path d="M127 174v164M45 256h164" stroke="#fff" stroke-width="43" stroke-linecap="round"/><path d="M328 197 L440 315 M440 197 L328 315" stroke="#fff" stroke-width="43" stroke-linecap="round"/></svg>tirayafloja.com</div>
+<script>
+window.pinta = function (d) {
+  document.getElementById('gancho').textContent = d.gancho || '';
+  document.getElementById('sub').textContent = d.sub || '';
+  var h = document.getElementById('gancho'), t = 104, top = document.querySelector('.top');
+  while (top.offsetHeight > 220 && t > 60) { t -= 4; h.style.fontSize = t + 'px'; }
+};
+</script>
+</body></html>
